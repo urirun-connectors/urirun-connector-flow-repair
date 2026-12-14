@@ -1,0 +1,38 @@
+{
+  "authority": "catalog_only_no_execution_grant",
+  "entries": [
+    {
+      "content_sha256": "sha256:60cdc30e02e0571757d56c2ad6e599f8e34a49ddc7951bacfce0ed6c627ac30a",
+      "effects": [
+        "read"
+      ],
+      "id": "flow://host/doctor/query/report",
+      "scheme": "flow",
+      "source_id": "FLOW_REPAIR_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_flow_repair/connector.manifest.json",
+      "uri": "flow://host/doctor/query/report"
+    },
+    {
+      "content_sha256": "sha256:60cdc30e02e0571757d56c2ad6e599f8e34a49ddc7951bacfce0ed6c627ac30a",
+      "effects": [
+        "write"
+      ],
+      "id": "flow://host/repair/command/run",
+      "scheme": "flow",
+      "source_id": "FLOW_REPAIR_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_flow_repair/connector.manifest.json",
+      "uri": "flow://host/repair/command/run"
+    }
+  ],
+  "entry_count": 2,
+  "generated_by": "wellmanifest-registry/0.1.0",
+  "grants_execution_authority": false,
+  "projection_id": "FLOW_REPAIR_ROUTES_V1",
+  "schema": "wellmanifest.registry/projection/v1",
+  "source_dsl": "urirun_connector_flow_repair/connector.registry.policy",
+  "spec_sha256": "sha256:ac5ca6aa7e703185f1eaaef9f3613caea3ecdeace965c282de1dd75371ac23df",
+  "target_schema": "wellmanifest.registry/connectors/v1",
+  "ttl": null
+}
